@@ -1,0 +1,942 @@
+[
+  {
+    "group": 1,
+    "seed": 17251,
+    "rows": [
+      {
+        "radius": 0.18,
+        "order": 0,
+        "observed": 75.454,
+        "samples": {
+          "all": {
+            "median": -1.336,
+            "sd": 78.762,
+            "mad_sigma": 33.148,
+            "p95": 75.161,
+            "exceed": 44,
+            "scaled": 0.975
+          },
+          "original": {
+            "median": -3.189,
+            "sd": 27.996,
+            "mad_sigma": 27.036,
+            "p95": 44.951,
+            "exceed": 2,
+            "scaled": 2.809
+          },
+          "sky_only": {
+            "median": -3.468,
+            "sd": 29.777,
+            "mad_sigma": 27.682,
+            "p95": 52.222,
+            "exceed": 2,
+            "scaled": 2.65
+          },
+          "after": {
+            "median": -2.14,
+            "sd": 26.852,
+            "mad_sigma": 23.002,
+            "p95": 43.227,
+            "exceed": 2,
+            "scaled": 2.89
+          },
+          "early": {
+            "median": -1.414,
+            "sd": 24.182,
+            "mad_sigma": 21.012,
+            "p95": 42.675,
+            "exceed": 1,
+            "scaled": 3.179
+          }
+        }
+      },
+      {
+        "radius": 0.18,
+        "order": 1,
+        "observed": 84.89,
+        "samples": {
+          "all": {
+            "median": 0.349,
+            "sd": 49.736,
+            "mad_sigma": 31.728,
+            "p95": 64.684,
+            "exceed": 23,
+            "scaled": 1.7
+          },
+          "original": {
+            "median": -0.909,
+            "sd": 26.509,
+            "mad_sigma": 23.224,
+            "p95": 48.573,
+            "exceed": 1,
+            "scaled": 3.237
+          },
+          "sky_only": {
+            "median": -0.901,
+            "sd": 27.96,
+            "mad_sigma": 26.673,
+            "p95": 52.571,
+            "exceed": 1,
+            "scaled": 3.068
+          },
+          "after": {
+            "median": -0.023,
+            "sd": 25.649,
+            "mad_sigma": 23.057,
+            "p95": 48.428,
+            "exceed": 1,
+            "scaled": 3.311
+          },
+          "early": {
+            "median": -0.166,
+            "sd": 23.377,
+            "mad_sigma": 19.973,
+            "p95": 44.539,
+            "exceed": 0,
+            "scaled": 3.638
+          }
+        }
+      },
+      {
+        "radius": 0.18,
+        "order": 2,
+        "observed": 49.249,
+        "samples": {
+          "all": {
+            "median": -0.627,
+            "sd": 65.112,
+            "mad_sigma": 41.803,
+            "p95": 75.504,
+            "exceed": 101,
+            "scaled": 0.766
+          },
+          "original": {
+            "median": -1.63,
+            "sd": 35.267,
+            "mad_sigma": 31.285,
+            "p95": 55.664,
+            "exceed": 13,
+            "scaled": 1.443
+          },
+          "sky_only": {
+            "median": -1.756,
+            "sd": 36.251,
+            "mad_sigma": 34.287,
+            "p95": 55.664,
+            "exceed": 14,
+            "scaled": 1.407
+          },
+          "after": {
+            "median": -1.7,
+            "sd": 33.824,
+            "mad_sigma": 31.182,
+            "p95": 47.539,
+            "exceed": 10,
+            "scaled": 1.506
+          },
+          "early": {
+            "median": -3.048,
+            "sd": 29.523,
+            "mad_sigma": 28.96,
+            "p95": 44.152,
+            "exceed": 7,
+            "scaled": 1.771
+          }
+        }
+      },
+      {
+        "radius": 0.22,
+        "order": 0,
+        "observed": 77.843,
+        "samples": {
+          "all": {
+            "median": -1.244,
+            "sd": 84.346,
+            "mad_sigma": 36.577,
+            "p95": 73.943,
+            "exceed": 41,
+            "scaled": 0.938
+          },
+          "original": {
+            "median": -1.423,
+            "sd": 30.624,
+            "mad_sigma": 29.315,
+            "p95": 42.57,
+            "exceed": 0,
+            "scaled": 2.588
+          },
+          "sky_only": {
+            "median": -1.423,
+            "sd": 31.513,
+            "mad_sigma": 28.94,
+            "p95": 52.772,
+            "exceed": 0,
+            "scaled": 2.515
+          },
+          "after": {
+            "median": -1.39,
+            "sd": 30.021,
+            "mad_sigma": 28.989,
+            "p95": 44.532,
+            "exceed": 0,
+            "scaled": 2.639
+          },
+          "early": {
+            "median": -1.503,
+            "sd": 26.042,
+            "mad_sigma": 25.743,
+            "p95": 42.508,
+            "exceed": 0,
+            "scaled": 3.047
+          }
+        }
+      },
+      {
+        "radius": 0.22,
+        "order": 1,
+        "observed": 88.7,
+        "samples": {
+          "all": {
+            "median": 0.755,
+            "sd": 54.698,
+            "mad_sigma": 32.262,
+            "p95": 67.489,
+            "exceed": 24,
+            "scaled": 1.608
+          },
+          "original": {
+            "median": -0.899,
+            "sd": 26.957,
+            "mad_sigma": 26.792,
+            "p95": 46.247,
+            "exceed": 0,
+            "scaled": 3.324
+          },
+          "sky_only": {
+            "median": -0.731,
+            "sd": 28.136,
+            "mad_sigma": 26.792,
+            "p95": 52.383,
+            "exceed": 0,
+            "scaled": 3.179
+          },
+          "after": {
+            "median": -1.082,
+            "sd": 26.951,
+            "mad_sigma": 25.072,
+            "p95": 47.126,
+            "exceed": 0,
+            "scaled": 3.331
+          },
+          "early": {
+            "median": -1.205,
+            "sd": 23.753,
+            "mad_sigma": 23.446,
+            "p95": 46.247,
+            "exceed": 0,
+            "scaled": 3.785
+          }
+        }
+      },
+      {
+        "radius": 0.22,
+        "order": 2,
+        "observed": 62.024,
+        "samples": {
+          "all": {
+            "median": -0.197,
+            "sd": 54.015,
+            "mad_sigma": 36.241,
+            "p95": 71.187,
+            "exceed": 70,
+            "scaled": 1.152
+          },
+          "original": {
+            "median": -2.15,
+            "sd": 32.153,
+            "mad_sigma": 29.467,
+            "p95": 52.292,
+            "exceed": 7,
+            "scaled": 1.996
+          },
+          "sky_only": {
+            "median": -3.461,
+            "sd": 33.042,
+            "mad_sigma": 29.286,
+            "p95": 55.231,
+            "exceed": 9,
+            "scaled": 1.982
+          },
+          "after": {
+            "median": -1.348,
+            "sd": 29.884,
+            "mad_sigma": 27.92,
+            "p95": 49.569,
+            "exceed": 4,
+            "scaled": 2.121
+          },
+          "early": {
+            "median": -1.751,
+            "sd": 26.046,
+            "mad_sigma": 24.37,
+            "p95": 44.968,
+            "exceed": 5,
+            "scaled": 2.449
+          }
+        }
+      },
+      {
+        "radius": 0.26,
+        "order": 0,
+        "observed": 77.052,
+        "samples": {
+          "all": {
+            "median": -1.402,
+            "sd": 96.089,
+            "mad_sigma": 37.727,
+            "p95": 81.752,
+            "exceed": 47,
+            "scaled": 0.816
+          },
+          "original": {
+            "median": -1.925,
+            "sd": 32.348,
+            "mad_sigma": 29.16,
+            "p95": 46.712,
+            "exceed": 0,
+            "scaled": 2.442
+          },
+          "sky_only": {
+            "median": -2.082,
+            "sd": 33.539,
+            "mad_sigma": 29.786,
+            "p95": 51.739,
+            "exceed": 1,
+            "scaled": 2.359
+          },
+          "after": {
+            "median": -2.082,
+            "sd": 31.322,
+            "mad_sigma": 29.368,
+            "p95": 44.692,
+            "exceed": 0,
+            "scaled": 2.526
+          },
+          "early": {
+            "median": -1.709,
+            "sd": 27.327,
+            "mad_sigma": 25.735,
+            "p95": 44.692,
+            "exceed": 0,
+            "scaled": 2.882
+          }
+        }
+      },
+      {
+        "radius": 0.26,
+        "order": 1,
+        "observed": 90.403,
+        "samples": {
+          "all": {
+            "median": -0.395,
+            "sd": 67.102,
+            "mad_sigma": 32.83,
+            "p95": 69.464,
+            "exceed": 28,
+            "scaled": 1.353
+          },
+          "original": {
+            "median": -0.266,
+            "sd": 28.079,
+            "mad_sigma": 29.274,
+            "p95": 43.716,
+            "exceed": 0,
+            "scaled": 3.229
+          },
+          "sky_only": {
+            "median": -0.665,
+            "sd": 29.325,
+            "mad_sigma": 29.288,
+            "p95": 50.431,
+            "exceed": 0,
+            "scaled": 3.105
+          },
+          "after": {
+            "median": -0.266,
+            "sd": 27.944,
+            "mad_sigma": 28.665,
+            "p95": 44.996,
+            "exceed": 0,
+            "scaled": 3.245
+          },
+          "early": {
+            "median": -0.304,
+            "sd": 24.747,
+            "mad_sigma": 23.846,
+            "p95": 41.688,
+            "exceed": 0,
+            "scaled": 3.665
+          }
+        }
+      },
+      {
+        "radius": 0.26,
+        "order": 2,
+        "observed": 72.766,
+        "samples": {
+          "all": {
+            "median": -0.324,
+            "sd": 60.745,
+            "mad_sigma": 34.796,
+            "p95": 74.821,
+            "exceed": 45,
+            "scaled": 1.203
+          },
+          "original": {
+            "median": -1.962,
+            "sd": 29.826,
+            "mad_sigma": 30.344,
+            "p95": 43.546,
+            "exceed": 4,
+            "scaled": 2.505
+          },
+          "sky_only": {
+            "median": -1.962,
+            "sd": 30.573,
+            "mad_sigma": 29.616,
+            "p95": 47.602,
+            "exceed": 5,
+            "scaled": 2.444
+          },
+          "after": {
+            "median": -1.793,
+            "sd": 28.525,
+            "mad_sigma": 27.245,
+            "p95": 43.434,
+            "exceed": 3,
+            "scaled": 2.614
+          },
+          "early": {
+            "median": -1.793,
+            "sd": 25.229,
+            "mad_sigma": 22.708,
+            "p95": 42.964,
+            "exceed": 2,
+            "scaled": 2.955
+          }
+        }
+      }
+    ],
+    "pools": {
+      "all": {
+        "size": 889,
+        "overlap_original": 200,
+        "mean_2013_median": 251.31,
+        "fitted_2015_median": -11.15,
+        "aperture_2015_median": 85.07
+      },
+      "original": {
+        "size": 200,
+        "overlap_original": 200,
+        "mean_2013_median": 254.8,
+        "fitted_2015_median": -8.35,
+        "aperture_2015_median": 88.31
+      },
+      "sky_only": {
+        "size": 200,
+        "overlap_original": 181,
+        "mean_2013_median": 253.65,
+        "fitted_2015_median": -10.67,
+        "aperture_2015_median": 86.13
+      },
+      "after": {
+        "size": 200,
+        "overlap_original": 167,
+        "mean_2013_median": 251.64,
+        "fitted_2015_median": -14.69,
+        "aperture_2015_median": 70.34
+      },
+      "early": {
+        "size": 200,
+        "overlap_original": 141,
+        "mean_2013_median": 258.46,
+        "fitted_2015_median": -5.52,
+        "aperture_2015_median": 71.86
+      }
+    },
+    "max_svd_diff_nJy": 5.991296347929165e-11,
+    "aperture_2015_target": 41.43,
+    "central_2013_target": 268.45,
+    "central_2015_target": 6.34
+  },
+  {
+    "group": 2,
+    "seed": 17252,
+    "rows": [
+      {
+        "radius": 0.18,
+        "order": 0,
+        "observed": 82.534,
+        "samples": {
+          "all": {
+            "median": 0.345,
+            "sd": 94.864,
+            "mad_sigma": 34.111,
+            "p95": 70.072,
+            "exceed": 36,
+            "scaled": 0.866
+          },
+          "original": {
+            "median": 0.281,
+            "sd": 27.547,
+            "mad_sigma": 22.589,
+            "p95": 45.294,
+            "exceed": 1,
+            "scaled": 2.986
+          },
+          "sky_only": {
+            "median": 0.595,
+            "sd": 29.253,
+            "mad_sigma": 24.185,
+            "p95": 48.783,
+            "exceed": 2,
+            "scaled": 2.801
+          },
+          "after": {
+            "median": 1.848,
+            "sd": 26.434,
+            "mad_sigma": 22.459,
+            "p95": 45.294,
+            "exceed": 1,
+            "scaled": 3.052
+          },
+          "early": {
+            "median": 0.985,
+            "sd": 22.701,
+            "mad_sigma": 20.252,
+            "p95": 41.379,
+            "exceed": 0,
+            "scaled": 3.592
+          }
+        }
+      },
+      {
+        "radius": 0.18,
+        "order": 1,
+        "observed": 91.604,
+        "samples": {
+          "all": {
+            "median": 1.925,
+            "sd": 50.928,
+            "mad_sigma": 30.4,
+            "p95": 59.502,
+            "exceed": 20,
+            "scaled": 1.761
+          },
+          "original": {
+            "median": 0.109,
+            "sd": 26.44,
+            "mad_sigma": 24.22,
+            "p95": 50.066,
+            "exceed": 1,
+            "scaled": 3.461
+          },
+          "sky_only": {
+            "median": 0.447,
+            "sd": 27.902,
+            "mad_sigma": 24.709,
+            "p95": 52.693,
+            "exceed": 1,
+            "scaled": 3.267
+          },
+          "after": {
+            "median": 2.186,
+            "sd": 25.073,
+            "mad_sigma": 24.496,
+            "p95": 46.68,
+            "exceed": 1,
+            "scaled": 3.566
+          },
+          "early": {
+            "median": 1.031,
+            "sd": 22.292,
+            "mad_sigma": 21.409,
+            "p95": 41.149,
+            "exceed": 0,
+            "scaled": 4.063
+          }
+        }
+      },
+      {
+        "radius": 0.18,
+        "order": 2,
+        "observed": 61.935,
+        "samples": {
+          "all": {
+            "median": 4.169,
+            "sd": 77.921,
+            "mad_sigma": 41.859,
+            "p95": 85.181,
+            "exceed": 81,
+            "scaled": 0.741
+          },
+          "original": {
+            "median": 6.363,
+            "sd": 36.353,
+            "mad_sigma": 33.143,
+            "p95": 66.794,
+            "exceed": 12,
+            "scaled": 1.529
+          },
+          "sky_only": {
+            "median": 6.319,
+            "sd": 37.413,
+            "mad_sigma": 34.249,
+            "p95": 68.522,
+            "exceed": 14,
+            "scaled": 1.487
+          },
+          "after": {
+            "median": 7.663,
+            "sd": 34.967,
+            "mad_sigma": 30.958,
+            "p95": 65.833,
+            "exceed": 11,
+            "scaled": 1.552
+          },
+          "early": {
+            "median": 3.766,
+            "sd": 31.652,
+            "mad_sigma": 30.102,
+            "p95": 59.876,
+            "exceed": 9,
+            "scaled": 1.838
+          }
+        }
+      },
+      {
+        "radius": 0.22,
+        "order": 0,
+        "observed": 86.071,
+        "samples": {
+          "all": {
+            "median": -0.388,
+            "sd": 113.476,
+            "mad_sigma": 36.027,
+            "p95": 78.137,
+            "exceed": 42,
+            "scaled": 0.762
+          },
+          "original": {
+            "median": -0.357,
+            "sd": 30.133,
+            "mad_sigma": 26.608,
+            "p95": 45.895,
+            "exceed": 0,
+            "scaled": 2.868
+          },
+          "sky_only": {
+            "median": -0.247,
+            "sd": 31.316,
+            "mad_sigma": 27.566,
+            "p95": 50.47,
+            "exceed": 1,
+            "scaled": 2.756
+          },
+          "after": {
+            "median": -0.357,
+            "sd": 29.154,
+            "mad_sigma": 26.04,
+            "p95": 45.895,
+            "exceed": 0,
+            "scaled": 2.965
+          },
+          "early": {
+            "median": -0.247,
+            "sd": 24.165,
+            "mad_sigma": 24.173,
+            "p95": 42.075,
+            "exceed": 0,
+            "scaled": 3.572
+          }
+        }
+      },
+      {
+        "radius": 0.22,
+        "order": 1,
+        "observed": 97.039,
+        "samples": {
+          "all": {
+            "median": 1.202,
+            "sd": 67.354,
+            "mad_sigma": 31.392,
+            "p95": 62.049,
+            "exceed": 22,
+            "scaled": 1.423
+          },
+          "original": {
+            "median": 0.399,
+            "sd": 26.808,
+            "mad_sigma": 26.829,
+            "p95": 50.614,
+            "exceed": 0,
+            "scaled": 3.605
+          },
+          "sky_only": {
+            "median": 0.605,
+            "sd": 28.114,
+            "mad_sigma": 27.078,
+            "p95": 52.818,
+            "exceed": 0,
+            "scaled": 3.43
+          },
+          "after": {
+            "median": 1.075,
+            "sd": 26.188,
+            "mad_sigma": 25.06,
+            "p95": 47.918,
+            "exceed": 0,
+            "scaled": 3.664
+          },
+          "early": {
+            "median": 0.605,
+            "sd": 21.992,
+            "mad_sigma": 22.855,
+            "p95": 37.108,
+            "exceed": 0,
+            "scaled": 4.385
+          }
+        }
+      },
+      {
+        "radius": 0.22,
+        "order": 2,
+        "observed": 74.78,
+        "samples": {
+          "all": {
+            "median": 4.93,
+            "sd": 53.096,
+            "mad_sigma": 35.669,
+            "p95": 77.514,
+            "exceed": 51,
+            "scaled": 1.316
+          },
+          "original": {
+            "median": 5.499,
+            "sd": 32.185,
+            "mad_sigma": 28.487,
+            "p95": 63.018,
+            "exceed": 6,
+            "scaled": 2.153
+          },
+          "sky_only": {
+            "median": 4.733,
+            "sd": 32.953,
+            "mad_sigma": 29.319,
+            "p95": 63.616,
+            "exceed": 7,
+            "scaled": 2.126
+          },
+          "after": {
+            "median": 6.045,
+            "sd": 29.792,
+            "mad_sigma": 27.678,
+            "p95": 56.417,
+            "exceed": 4,
+            "scaled": 2.307
+          },
+          "early": {
+            "median": 4.566,
+            "sd": 27.063,
+            "mad_sigma": 25.711,
+            "p95": 48.981,
+            "exceed": 3,
+            "scaled": 2.594
+          }
+        }
+      },
+      {
+        "radius": 0.26,
+        "order": 0,
+        "observed": 85.471,
+        "samples": {
+          "all": {
+            "median": -1.845,
+            "sd": 133.787,
+            "mad_sigma": 38.353,
+            "p95": 86.468,
+            "exceed": 45,
+            "scaled": 0.653
+          },
+          "original": {
+            "median": 0.257,
+            "sd": 31.962,
+            "mad_sigma": 27.146,
+            "p95": 48.423,
+            "exceed": 0,
+            "scaled": 2.666
+          },
+          "sky_only": {
+            "median": 1.09,
+            "sd": 33.508,
+            "mad_sigma": 30.011,
+            "p95": 53.248,
+            "exceed": 2,
+            "scaled": 2.518
+          },
+          "after": {
+            "median": 0.096,
+            "sd": 30.264,
+            "mad_sigma": 26.713,
+            "p95": 47.703,
+            "exceed": 0,
+            "scaled": 2.821
+          },
+          "early": {
+            "median": 0.096,
+            "sd": 25.265,
+            "mad_sigma": 24.94,
+            "p95": 45.54,
+            "exceed": 0,
+            "scaled": 3.379
+          }
+        }
+      },
+      {
+        "radius": 0.26,
+        "order": 1,
+        "observed": 99.437,
+        "samples": {
+          "all": {
+            "median": 0.714,
+            "sd": 91.793,
+            "mad_sigma": 31.985,
+            "p95": 71.045,
+            "exceed": 26,
+            "scaled": 1.076
+          },
+          "original": {
+            "median": 0.449,
+            "sd": 27.724,
+            "mad_sigma": 28.466,
+            "p95": 49.451,
+            "exceed": 0,
+            "scaled": 3.57
+          },
+          "sky_only": {
+            "median": 0.68,
+            "sd": 29.238,
+            "mad_sigma": 28.683,
+            "p95": 50.227,
+            "exceed": 0,
+            "scaled": 3.378
+          },
+          "after": {
+            "median": 0.759,
+            "sd": 27.071,
+            "mad_sigma": 25.797,
+            "p95": 48.652,
+            "exceed": 0,
+            "scaled": 3.645
+          },
+          "early": {
+            "median": 0.528,
+            "sd": 22.648,
+            "mad_sigma": 23.665,
+            "p95": 40.181,
+            "exceed": 0,
+            "scaled": 4.367
+          }
+        }
+      },
+      {
+        "radius": 0.26,
+        "order": 2,
+        "observed": 82.411,
+        "samples": {
+          "all": {
+            "median": 2.308,
+            "sd": 56.818,
+            "mad_sigma": 34.154,
+            "p95": 71.837,
+            "exceed": 36,
+            "scaled": 1.41
+          },
+          "original": {
+            "median": 2.897,
+            "sd": 30.013,
+            "mad_sigma": 28.243,
+            "p95": 49.124,
+            "exceed": 3,
+            "scaled": 2.649
+          },
+          "sky_only": {
+            "median": 2.897,
+            "sd": 30.254,
+            "mad_sigma": 28.071,
+            "p95": 57.652,
+            "exceed": 4,
+            "scaled": 2.628
+          },
+          "after": {
+            "median": 4.241,
+            "sd": 29.093,
+            "mad_sigma": 24.917,
+            "p95": 49.02,
+            "exceed": 3,
+            "scaled": 2.687
+          },
+          "early": {
+            "median": 2.08,
+            "sd": 25.456,
+            "mad_sigma": 22.242,
+            "p95": 46.526,
+            "exceed": 1,
+            "scaled": 3.156
+          }
+        }
+      }
+    ],
+    "pools": {
+      "all": {
+        "size": 889,
+        "overlap_original": 200,
+        "mean_2013_median": 256.8,
+        "fitted_2015_median": -11.84,
+        "aperture_2015_median": 86.15
+      },
+      "original": {
+        "size": 200,
+        "overlap_original": 200,
+        "mean_2013_median": 259.86,
+        "fitted_2015_median": -6.45,
+        "aperture_2015_median": 92.58
+      },
+      "sky_only": {
+        "size": 200,
+        "overlap_original": 182,
+        "mean_2013_median": 259.54,
+        "fitted_2015_median": -7.78,
+        "aperture_2015_median": 88.7
+      },
+      "after": {
+        "size": 200,
+        "overlap_original": 167,
+        "mean_2013_median": 259.31,
+        "fitted_2015_median": -12.97,
+        "aperture_2015_median": 70.17
+      },
+      "early": {
+        "size": 200,
+        "overlap_original": 139,
+        "mean_2013_median": 261.17,
+        "fitted_2015_median": -7.57,
+        "aperture_2015_median": 72.51
+      }
+    },
+    "max_svd_diff_nJy": 5.1386450650170445e-11,
+    "aperture_2015_target": 41.43,
+    "central_2013_target": 271.97,
+    "central_2015_target": 1.02
+  }
+]

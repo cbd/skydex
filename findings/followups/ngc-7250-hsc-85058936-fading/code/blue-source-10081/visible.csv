@@ -1,0 +1,3 @@
+root,visit,chip,exposure_s,matches,held_out,median_mas,bad_core,bad_fit,pixels_fit,retained,total,calibrators,usable,gain,raw_profile_nJy,profile_nJy,formal_only_nJy,half1_nJy,half2_nJy,partial_aperture_nJy,lost_fraction
+icuq03ktq,icuq03020,2,390.000000,118,43,14.170000,0,5,97,92,97,98,1,0.945472,275.577946,260.551158,23.432324,261.536684,259.168817,94.734010,0.035014
+icuq03kxq,icuq03020,2,320.000000,114,41,10.730000,0,1,97,96,97,88,1,0.945472,326.741200,308.924568,27.910269,310.093065,307.285584,63.510056,0.013986

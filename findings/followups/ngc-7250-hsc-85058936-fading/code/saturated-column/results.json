@@ -1,0 +1,2693 @@
+{
+  "catalogue_sha256": "6b6af243a200d8f5729ef7b9c9516facd81dedc30c7488ca0f6420ce43ecca0a",
+  "directions": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      1.2,
+      0.0
+    ],
+    [
+      0.848528137423857,
+      0.8485281374238569
+    ],
+    [
+      7.347880794884119e-17,
+      1.2
+    ],
+    [
+      -0.8485281374238569,
+      0.848528137423857
+    ],
+    [
+      -1.2,
+      1.4695761589768238e-16
+    ],
+    [
+      -0.8485281374238572,
+      -0.8485281374238569
+    ],
+    [
+      -2.2043642384652356e-16,
+      -1.2
+    ],
+    [
+      0.8485281374238568,
+      -0.8485281374238572
+    ]
+  ],
+  "gaia_arcsec": {
+    "H": 8.901700581799034,
+    "P": 22.392188264312328
+  },
+  "gaia_dr3": "1957256114785063936",
+  "id": {
+    "color": "1.08",
+    "dec": "40.555170",
+    "early": "322",
+    "id": "34989",
+    "late": "247",
+    "moved_arcsec": "",
+    "n_early": "2",
+    "n_late": "4",
+    "oct2015": "22705",
+    "ra": "334.580898",
+    "selected": "late",
+    "target": "0"
+  },
+  "screen": [
+    {
+      "both": 0,
+      "covered": 1155,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 0,
+      "radius_mas": 80,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1156,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 1,
+      "radius_mas": 80,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1154,
+      "either": 2,
+      "keys": [],
+      "ks": 0,
+      "kv": 2,
+      "offset": 2,
+      "radius_mas": 80,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1146,
+      "either": 1,
+      "keys": [],
+      "ks": 0,
+      "kv": 1,
+      "offset": 3,
+      "radius_mas": 80,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1150,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 4,
+      "radius_mas": 80,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1157,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 5,
+      "radius_mas": 80,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1149,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 6,
+      "radius_mas": 80,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1145,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 7,
+      "radius_mas": 80,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1149,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 8,
+      "radius_mas": 80,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1155,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 0,
+      "radius_mas": 80,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1156,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 1,
+      "radius_mas": 80,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1154,
+      "either": 2,
+      "keys": [],
+      "ks": 0,
+      "kv": 2,
+      "offset": 2,
+      "radius_mas": 80,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1146,
+      "either": 1,
+      "keys": [],
+      "ks": 0,
+      "kv": 1,
+      "offset": 3,
+      "radius_mas": 80,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1150,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 4,
+      "radius_mas": 80,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1157,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 5,
+      "radius_mas": 80,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1149,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 6,
+      "radius_mas": 80,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1145,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 7,
+      "radius_mas": 80,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1149,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 8,
+      "radius_mas": 80,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1155,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 0,
+      "radius_mas": 120,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1156,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 1,
+      "radius_mas": 120,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1154,
+      "either": 2,
+      "keys": [],
+      "ks": 0,
+      "kv": 2,
+      "offset": 2,
+      "radius_mas": 120,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1146,
+      "either": 1,
+      "keys": [],
+      "ks": 0,
+      "kv": 1,
+      "offset": 3,
+      "radius_mas": 120,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1150,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 4,
+      "radius_mas": 120,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1157,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 5,
+      "radius_mas": 120,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1149,
+      "either": 2,
+      "keys": [],
+      "ks": 0,
+      "kv": 2,
+      "offset": 6,
+      "radius_mas": 120,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1145,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 7,
+      "radius_mas": 120,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1149,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 8,
+      "radius_mas": 120,
+      "rule": "centre"
+    },
+    {
+      "both": 1,
+      "covered": 1155,
+      "either": 1,
+      "keys": [
+        "late-34989"
+      ],
+      "ks": 1,
+      "kv": 1,
+      "offset": 0,
+      "radius_mas": 120,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1156,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 1,
+      "radius_mas": 120,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1154,
+      "either": 2,
+      "keys": [],
+      "ks": 0,
+      "kv": 2,
+      "offset": 2,
+      "radius_mas": 120,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1146,
+      "either": 1,
+      "keys": [],
+      "ks": 0,
+      "kv": 1,
+      "offset": 3,
+      "radius_mas": 120,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1150,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 4,
+      "radius_mas": 120,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1157,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 5,
+      "radius_mas": 120,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1149,
+      "either": 2,
+      "keys": [],
+      "ks": 0,
+      "kv": 2,
+      "offset": 6,
+      "radius_mas": 120,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1145,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 7,
+      "radius_mas": 120,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1149,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 8,
+      "radius_mas": 120,
+      "rule": "cell"
+    },
+    {
+      "both": 1,
+      "covered": 1155,
+      "either": 1,
+      "keys": [
+        "late-34989"
+      ],
+      "ks": 1,
+      "kv": 1,
+      "offset": 0,
+      "radius_mas": 160,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1156,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 1,
+      "radius_mas": 160,
+      "rule": "centre"
+    },
+    {
+      "both": 2,
+      "covered": 1154,
+      "either": 4,
+      "keys": [
+        "early-8337",
+        "late-18007"
+      ],
+      "ks": 2,
+      "kv": 4,
+      "offset": 2,
+      "radius_mas": 160,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1146,
+      "either": 1,
+      "keys": [],
+      "ks": 0,
+      "kv": 1,
+      "offset": 3,
+      "radius_mas": 160,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1150,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 4,
+      "radius_mas": 160,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1157,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 5,
+      "radius_mas": 160,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1149,
+      "either": 2,
+      "keys": [],
+      "ks": 0,
+      "kv": 2,
+      "offset": 6,
+      "radius_mas": 160,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1145,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 7,
+      "radius_mas": 160,
+      "rule": "centre"
+    },
+    {
+      "both": 1,
+      "covered": 1149,
+      "either": 1,
+      "keys": [
+        "early-949"
+      ],
+      "ks": 1,
+      "kv": 1,
+      "offset": 8,
+      "radius_mas": 160,
+      "rule": "centre"
+    },
+    {
+      "both": 1,
+      "covered": 1155,
+      "either": 1,
+      "keys": [
+        "late-34989"
+      ],
+      "ks": 1,
+      "kv": 1,
+      "offset": 0,
+      "radius_mas": 160,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1156,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 1,
+      "radius_mas": 160,
+      "rule": "cell"
+    },
+    {
+      "both": 2,
+      "covered": 1154,
+      "either": 4,
+      "keys": [
+        "early-8337",
+        "late-18007"
+      ],
+      "ks": 2,
+      "kv": 4,
+      "offset": 2,
+      "radius_mas": 160,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1146,
+      "either": 1,
+      "keys": [],
+      "ks": 0,
+      "kv": 1,
+      "offset": 3,
+      "radius_mas": 160,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1150,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 4,
+      "radius_mas": 160,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1157,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 5,
+      "radius_mas": 160,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1149,
+      "either": 2,
+      "keys": [],
+      "ks": 0,
+      "kv": 2,
+      "offset": 6,
+      "radius_mas": 160,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1145,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 7,
+      "radius_mas": 160,
+      "rule": "cell"
+    },
+    {
+      "both": 1,
+      "covered": 1149,
+      "either": 1,
+      "keys": [
+        "early-949"
+      ],
+      "ks": 1,
+      "kv": 1,
+      "offset": 8,
+      "radius_mas": 160,
+      "rule": "cell"
+    },
+    {
+      "both": 1,
+      "covered": 1155,
+      "either": 1,
+      "keys": [
+        "late-34989"
+      ],
+      "ks": 1,
+      "kv": 1,
+      "offset": 0,
+      "radius_mas": 200,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1156,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 1,
+      "radius_mas": 200,
+      "rule": "centre"
+    },
+    {
+      "both": 2,
+      "covered": 1154,
+      "either": 4,
+      "keys": [
+        "early-8337",
+        "late-18007"
+      ],
+      "ks": 2,
+      "kv": 4,
+      "offset": 2,
+      "radius_mas": 200,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1146,
+      "either": 1,
+      "keys": [],
+      "ks": 0,
+      "kv": 1,
+      "offset": 3,
+      "radius_mas": 200,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1150,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 4,
+      "radius_mas": 200,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1157,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 5,
+      "radius_mas": 200,
+      "rule": "centre"
+    },
+    {
+      "both": 0,
+      "covered": 1149,
+      "either": 2,
+      "keys": [],
+      "ks": 0,
+      "kv": 2,
+      "offset": 6,
+      "radius_mas": 200,
+      "rule": "centre"
+    },
+    {
+      "both": 1,
+      "covered": 1145,
+      "either": 1,
+      "keys": [
+        "late-34989"
+      ],
+      "ks": 1,
+      "kv": 1,
+      "offset": 7,
+      "radius_mas": 200,
+      "rule": "centre"
+    },
+    {
+      "both": 1,
+      "covered": 1149,
+      "either": 1,
+      "keys": [
+        "early-949"
+      ],
+      "ks": 1,
+      "kv": 1,
+      "offset": 8,
+      "radius_mas": 200,
+      "rule": "centre"
+    },
+    {
+      "both": 1,
+      "covered": 1155,
+      "either": 3,
+      "keys": [
+        "late-34989"
+      ],
+      "ks": 1,
+      "kv": 3,
+      "offset": 0,
+      "radius_mas": 200,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1156,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 1,
+      "radius_mas": 200,
+      "rule": "cell"
+    },
+    {
+      "both": 2,
+      "covered": 1154,
+      "either": 5,
+      "keys": [
+        "early-8337",
+        "late-18007"
+      ],
+      "ks": 3,
+      "kv": 4,
+      "offset": 2,
+      "radius_mas": 200,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1146,
+      "either": 1,
+      "keys": [],
+      "ks": 0,
+      "kv": 1,
+      "offset": 3,
+      "radius_mas": 200,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1150,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 4,
+      "radius_mas": 200,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1157,
+      "either": 0,
+      "keys": [],
+      "ks": 0,
+      "kv": 0,
+      "offset": 5,
+      "radius_mas": 200,
+      "rule": "cell"
+    },
+    {
+      "both": 0,
+      "covered": 1149,
+      "either": 2,
+      "keys": [],
+      "ks": 0,
+      "kv": 2,
+      "offset": 6,
+      "radius_mas": 200,
+      "rule": "cell"
+    },
+    {
+      "both": 1,
+      "covered": 1145,
+      "either": 1,
+      "keys": [
+        "late-34989"
+      ],
+      "ks": 1,
+      "kv": 1,
+      "offset": 7,
+      "radius_mas": 200,
+      "rule": "cell"
+    },
+    {
+      "both": 1,
+      "covered": 1149,
+      "either": 1,
+      "keys": [
+        "early-949"
+      ],
+      "ks": 1,
+      "kv": 1,
+      "offset": 8,
+      "radius_mas": 200,
+      "rule": "cell"
+    }
+  ],
+  "steps": 32,
+  "views": {
+    "icuq03ksq": {
+      "column": {
+        "cross_width": [
+          1,
+          17
+        ],
+        "edge": true,
+        "gaia_moved_arcsec": 0.011619942976962878,
+        "gaia_sep_arcsec": 0.012642944943229177,
+        "loc": [
+          1988.0,
+          419.0
+        ],
+        "nearest_mas": 128.44739388629543,
+        "pixel": [
+          1988,
+          980
+        ],
+        "row": 419,
+        "runs_e": [
+          0,
+          994,
+          995
+        ],
+        "runs_sat": [
+          0,
+          993,
+          994
+        ],
+        "sky": [
+          334.5829855071894,
+          40.549158979703684
+        ],
+        "sums_e": 87775678.484375
+      },
+      "coverage": {
+        "1": {
+          "centres": 388,
+          "projections": 3489,
+          "saturated": 214
+        },
+        "2": {
+          "centres": 768,
+          "projections": 6905,
+          "saturated": 3520
+        }
+      },
+      "duration": 390.0,
+      "etag": "\"6599f5e7a735ddc7fc9378e27e865910\"",
+      "headers": "c4887d63674e82fdc330331cfb0244ae7fec64393be3b6dee0d24b2b32b9c544",
+      "mjd": 57306.88935692,
+      "product": "https://stpubdata.s3.amazonaws.com/hst/public/icuq/icuq03ksq/icuq03ksq_flc.fits",
+      "references": {
+        "B": {
+          "centre": [
+            2174.056882937397,
+            76.95836204317106
+          ],
+          "chip": 1,
+          "jac": [
+            [
+              -0.03898873675564571,
+              -0.007774152931006029
+            ],
+            [
+              -0.010263424257262543,
+              0.03825389497649212
+            ]
+          ],
+          "n_sky": 450,
+          "nominal": {
+            "120": {
+              "area_pix": 28.79296875,
+              "clean_e": 63.51116536743939,
+              "dq": 0,
+              "east_mas": 0.0,
+              "electrons": 63.51116536743939,
+              "excluded": 0.0,
+              "north_mas": 0.0,
+              "peak": [
+                2175,
+                75
+              ],
+              "peak_column_e": 47.12400658801198,
+              "peak_e": 72.84402465820312,
+              "radius_mas": 120,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            },
+            "160": {
+              "area_pix": 51.19140625,
+              "clean_e": 113.08583008684218,
+              "dq": 0,
+              "east_mas": 0.0,
+              "electrons": 116.40633547864854,
+              "excluded": 0.01012972148035101,
+              "north_mas": 0.0,
+              "peak": [
+                2171,
+                75
+              ],
+              "peak_column_e": 6.5756637789309025,
+              "peak_e": 79.18522644042969,
+              "radius_mas": 160,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            },
+            "80": {
+              "area_pix": 12.79296875,
+              "clean_e": 40.70785527303815,
+              "dq": 0,
+              "east_mas": 0.0,
+              "electrons": 40.70785527303815,
+              "excluded": 0.0,
+              "north_mas": 0.0,
+              "peak": [
+                2173,
+                77
+              ],
+              "peak_column_e": 27.8391883559525,
+              "peak_e": 70.27246856689453,
+              "radius_mas": 80,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            }
+          },
+          "offsets": [],
+          "sky_e": 50.02835464477539
+        },
+        "H": {
+          "centre": [
+            2007.6589233918667,
+            195.85753537452007
+          ],
+          "chip": 2,
+          "jac": [
+            [
+              -0.03911026644413108,
+              -0.008041811977932412
+            ],
+            [
+              -0.010432159295687995,
+              0.03865235015894086
+            ]
+          ],
+          "n_sky": 448,
+          "nominal": {
+            "120": {
+              "area_pix": 28.3447265625,
+              "clean_e": 109.78574200253934,
+              "dq": 0,
+              "east_mas": 0.0,
+              "electrons": 88.10201759915799,
+              "excluded": 0.07055986218776916,
+              "north_mas": 0.0,
+              "peak": [
+                2007,
+                196
+              ],
+              "peak_column_e": 49.99513793922961,
+              "peak_e": 46.029884338378906,
+              "radius_mas": 120,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            },
+            "160": {
+              "area_pix": 50.4091796875,
+              "clean_e": 190.25780980754644,
+              "dq": 0,
+              "east_mas": 0.0,
+              "electrons": 168.5740854041651,
+              "excluded": 0.0396753133536101,
+              "north_mas": 0.0,
+              "peak": [
+                2007,
+                196
+              ],
+              "peak_column_e": 47.79190109204501,
+              "peak_e": 46.029884338378906,
+              "radius_mas": 160,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            },
+            "80": {
+              "area_pix": 12.599609375,
+              "clean_e": 101.01160283386707,
+              "dq": 0,
+              "east_mas": 0.0,
+              "electrons": 95.1189397200942,
+              "excluded": 0.055185242598046816,
+              "north_mas": 0.0,
+              "peak": [
+                2007,
+                196
+              ],
+              "peak_column_e": 50.96916255354881,
+              "peak_e": 46.029884338378906,
+              "radius_mas": 80,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            }
+          },
+          "offsets": [],
+          "sky_e": 24.298645973205566
+        },
+        "P": {
+          "centre": [
+            1984.7794653399626,
+            979.9454271706463
+          ],
+          "chip": 2,
+          "jac": [
+            [
+              -0.039036350305466275,
+              -0.007938312151622995
+            ],
+            [
+              -0.010387692059203002,
+              0.038464371246504925
+            ]
+          ],
+          "n_sky": 423,
+          "nominal": {
+            "120": {
+              "area_pix": 28.568359375,
+              "clean_e": 305.52744047902524,
+              "dq": 4352,
+              "east_mas": 0.0,
+              "electrons": 43966.191331518814,
+              "excluded": 0.05322349080467628,
+              "north_mas": 0.0,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 43652.12912007421,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.01821973063512682,
+              "sat_pixels": 3,
+              "saturated_e": 43652.12912007421
+            },
+            "160": {
+              "area_pix": 50.7861328125,
+              "clean_e": 579.5617105951533,
+              "dq": 4352,
+              "east_mas": 0.0,
+              "electrons": 396382.693609708,
+              "excluded": 0.11437361792135371,
+              "north_mas": 0.0,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 395793.72917281836,
+              "peak_e": 83873.84375,
+              "radius_mas": 160,
+              "sat_area": 0.09293337179117392,
+              "sat_pixels": 7,
+              "saturated_e": 395793.72917281836
+            },
+            "80": {
+              "area_pix": 12.6884765625,
+              "clean_e": 174.75954860635102,
+              "dq": 0,
+              "east_mas": 0.0,
+              "electrons": 177.48500769399107,
+              "excluded": 0.025167397829600553,
+              "north_mas": 0.0,
+              "peak": [
+                1984,
+                981
+              ],
+              "peak_column_e": 80.77853989601135,
+              "peak_e": 61.237525939941406,
+              "radius_mas": 80,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            }
+          },
+          "offsets": [
+            {
+              "area_pix": 28.5615234375,
+              "clean_e": 308.9629712048918,
+              "dq": 4352,
+              "east_mas": 5.0,
+              "electrons": 20613.81143909134,
+              "excluded": 0.04349164016822238,
+              "north_mas": 0.0,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 20296.31369692087,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.008479502171162855,
+              "sat_pixels": 3,
+              "saturated_e": 20296.31369692087
+            },
+            {
+              "area_pix": 28.576171875,
+              "clean_e": 307.61592240817845,
+              "dq": 4352,
+              "east_mas": 3.5355339059327378,
+              "electrons": 22754.283034386113,
+              "excluded": 0.04435787027544255,
+              "north_mas": 3.5355339059327373,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 22438.13234101236,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.009363679857836102,
+              "sat_pixels": 3,
+              "saturated_e": 22438.13234101236
+            },
+            {
+              "area_pix": 28.560546875,
+              "clean_e": 304.6900234464556,
+              "dq": 4352,
+              "east_mas": 3.061616997868383e-16,
+              "electrons": 36864.051544943824,
+              "excluded": 0.05026328386787937,
+              "north_mas": 5.0,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 36550.82675053179,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.01524994871093483,
+              "sat_pixels": 3,
+              "saturated_e": 36550.82675053179
+            },
+            {
+              "area_pix": 28.5712890625,
+              "clean_e": 301.9686042740941,
+              "dq": 4352,
+              "east_mas": -3.5355339059327373,
+              "electrons": 58673.18899977952,
+              "excluded": 0.05933622722767201,
+              "north_mas": 3.5355339059327378,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 58362.68562453985,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.02433605632840004,
+              "sat_pixels": 4,
+              "saturated_e": 58362.68562453985
+            },
+            {
+              "area_pix": 28.5576171875,
+              "clean_e": 301.38609835505486,
+              "dq": 4352,
+              "east_mas": -5.0,
+              "electrons": 72841.68381779641,
+              "excluded": 0.06528057996785555,
+              "north_mas": 6.123233995736766e-16,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 72531.76294847578,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.030263652839995898,
+              "sat_pixels": 4,
+              "saturated_e": 72531.76294847578
+            },
+            {
+              "area_pix": 28.5595703125,
+              "clean_e": 303.2697158958763,
+              "dq": 4352,
+              "east_mas": -3.5355339059327386,
+              "electrons": 70022.55321273021,
+              "excluded": 0.06411352367926142,
+              "north_mas": -3.5355339059327373,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 69710.74872586876,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.02909899128056078,
+              "sat_pixels": 4,
+              "saturated_e": 69710.74872586876
+            },
+            {
+              "area_pix": 28.5673828125,
+              "clean_e": 306.10287655331194,
+              "dq": 4352,
+              "east_mas": -9.184850993605148e-16,
+              "electrons": 51645.082378016785,
+              "excluded": 0.05643865586435579,
+              "north_mas": -5.0,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 51330.4447304979,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.021433699107783817,
+              "sat_pixels": 4,
+              "saturated_e": 51330.4447304979
+            },
+            {
+              "area_pix": 28.548828125,
+              "clean_e": 308.31142223626375,
+              "dq": 4352,
+              "east_mas": 3.535533905932737,
+              "electrons": 31084.814506478608,
+              "excluded": 0.04788944379831703,
+              "north_mas": -3.5355339059327386,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 30767.968313276768,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.012861736334405145,
+              "sat_pixels": 3,
+              "saturated_e": 30767.968313276768
+            },
+            {
+              "area_pix": 28.5615234375,
+              "clean_e": 311.0189185645431,
+              "dq": 4352,
+              "east_mas": 10.0,
+              "electrons": 4083.7404150422662,
+              "excluded": 0.03658494888364618,
+              "north_mas": 0.0,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 3764.186725512147,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.0015728108865866585,
+              "sat_pixels": 2,
+              "saturated_e": 3764.186725512147
+            },
+            {
+              "area_pix": 28.56640625,
+              "clean_e": 308.42924798466265,
+              "dq": 4352,
+              "east_mas": 7.0710678118654755,
+              "electrons": 6456.132322477177,
+              "excluded": 0.03757008067824422,
+              "north_mas": 7.071067811865475,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 6139.168303526938,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.002563927252837413,
+              "sat_pixels": 2,
+              "saturated_e": 6139.168303526938
+            },
+            {
+              "area_pix": 28.5595703125,
+              "clean_e": 303.1932254116982,
+              "dq": 4352,
+              "east_mas": 6.123233995736766e-16,
+              "electrons": 30245.815839817747,
+              "excluded": 0.04749529834159685,
+              "north_mas": 10.0,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 29934.087843440473,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.01248076594289622,
+              "sat_pixels": 3,
+              "saturated_e": 29934.087843440473
+            },
+            {
+              "area_pix": 28.556640625,
+              "clean_e": 297.7572374548763,
+              "dq": 4352,
+              "east_mas": -7.071067811865475,
+              "electrons": 74135.96789311431,
+              "excluded": 0.0657957732029273,
+              "north_mas": 7.0710678118654755,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 73829.67588469386,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.030777648587647904,
+              "sat_pixels": 4,
+              "saturated_e": 73829.67588469386
+            },
+            {
+              "area_pix": 28.556640625,
+              "clean_e": 296.9172626286745,
+              "dq": 4352,
+              "east_mas": -10.0,
+              "electrons": 106496.59589441866,
+              "excluded": 0.07930374119417277,
+              "north_mas": 1.2246467991473533e-15,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 106191.1438608244,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.04428561657889337,
+              "sat_pixels": 5,
+              "saturated_e": 106191.1438608244
+            },
+            {
+              "area_pix": 28.55859375,
+              "clean_e": 301.35625285468996,
+              "dq": 4352,
+              "east_mas": -7.071067811865477,
+              "electrons": 99048.95409503393,
+              "excluded": 0.07622076323348378,
+              "north_mas": -7.071067811865475,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 98739.06307121366,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.041205033511147585,
+              "sat_pixels": 4,
+              "saturated_e": 98739.06307121366
+            },
+            {
+              "area_pix": 28.5703125,
+              "clean_e": 306.6242395080626,
+              "dq": 4352,
+              "east_mas": -1.8369701987210296e-15,
+              "electrons": 59328.30243092403,
+              "excluded": 0.059645884604867375,
+              "north_mas": -10.0,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 59013.14342045039,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.02464451736395953,
+              "sat_pixels": 4,
+              "saturated_e": 59013.14342045039
+            },
+            {
+              "area_pix": 28.556640625,
+              "clean_e": 310.39493648707867,
+              "dq": 4352,
+              "east_mas": 7.071067811865474,
+              "electrons": 19452.265811771154,
+              "excluded": 0.04302031324806785,
+              "north_mas": -7.071067811865477,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 19133.3361043185,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.008002188632788456,
+              "sat_pixels": 2,
+              "saturated_e": 19133.3361043185
+            },
+            {
+              "area_pix": 28.5693359375,
+              "clean_e": 312.9228360634297,
+              "dq": 0,
+              "east_mas": 20.0,
+              "electrons": 321.4576070290059,
+              "excluded": 0.03500256366433088,
+              "north_mas": 0.0,
+              "peak": [
+                1984,
+                981
+              ],
+              "peak_column_e": 104.7644598595798,
+              "peak_e": 61.237525939941406,
+              "radius_mas": 120,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            },
+            {
+              "area_pix": 28.556640625,
+              "clean_e": 305.9159267442301,
+              "dq": 0,
+              "east_mas": 14.142135623730951,
+              "electrons": 314.45069770980626,
+              "excluded": 0.035018124615279395,
+              "north_mas": 14.14213562373095,
+              "peak": [
+                1984,
+                981
+              ],
+              "peak_column_e": 101.62794699892402,
+              "peak_e": 61.237525939941406,
+              "radius_mas": 120,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            },
+            {
+              "area_pix": 28.5625,
+              "clean_e": 297.70529015827924,
+              "dq": 4352,
+              "east_mas": 1.2246467991473533e-15,
+              "electrons": 18707.099545081146,
+              "excluded": 0.04266958424507659,
+              "north_mas": 20.0,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 18400.85948395729,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.007658643326039387,
+              "sat_pixels": 3,
+              "saturated_e": 18400.85948395729
+            },
+            {
+              "area_pix": 28.5654296875,
+              "clean_e": 288.4583456646651,
+              "dq": 4352,
+              "east_mas": -14.14213562373095,
+              "electrons": 108918.0205253791,
+              "excluded": 0.08027075997401799,
+              "north_mas": 14.142135623730951,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 108621.02740874887,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.04526340979795562,
+              "sat_pixels": 4,
+              "saturated_e": 108621.02740874887
+            },
+            {
+              "area_pix": 28.57421875,
+              "clean_e": 287.341785825789,
+              "dq": 4352,
+              "east_mas": -20.0,
+              "electrons": 183395.47752651572,
+              "excluded": 0.11131237183868763,
+              "north_mas": 2.4492935982947065e-15,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 183099.60096972436,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.07631578947368421,
+              "sat_pixels": 5,
+              "saturated_e": 183099.60096972436
+            },
+            {
+              "area_pix": 28.5595703125,
+              "clean_e": 297.80285905115306,
+              "dq": 4352,
+              "east_mas": -14.142135623730955,
+              "electrons": 165983.5535127651,
+              "excluded": 0.10213711745597538,
+              "north_mas": -14.14213562373095,
+              "peak": [
+                1988,
+                979
+              ],
+              "peak_column_e": 165677.6992975101,
+              "peak_e": 83606.453125,
+              "radius_mas": 120,
+              "sat_area": 0.0691058300564199,
+              "sat_pixels": 4,
+              "saturated_e": 165677.6992975101
+            },
+            {
+              "area_pix": 28.556640625,
+              "clean_e": 307.0258591249585,
+              "dq": 4352,
+              "east_mas": -3.673940397442059e-15,
+              "electrons": 75773.57001195475,
+              "excluded": 0.06186307366117229,
+              "north_mas": -20.0,
+              "peak": [
+                1988,
+                979
+              ],
+              "peak_column_e": 75459.15124087036,
+              "peak_e": 83606.453125,
+              "radius_mas": 120,
+              "sat_area": 0.031529991108679295,
+              "sat_pixels": 4,
+              "saturated_e": 75459.15124087036
+            },
+            {
+              "area_pix": 28.552734375,
+              "clean_e": 312.78450073860586,
+              "dq": 4352,
+              "east_mas": 14.142135623730947,
+              "electrons": 2853.968813193962,
+              "excluded": 0.03567275463437992,
+              "north_mas": -14.142135623730955,
+              "peak": [
+                1988,
+                979
+              ],
+              "peak_column_e": 2532.749558337033,
+              "peak_e": 83606.453125,
+              "radius_mas": 120,
+              "sat_area": 0.0010602640399480128,
+              "sat_pixels": 2,
+              "saturated_e": 2532.749558337033
+            },
+            {
+              "area_pix": 28.552734375,
+              "clean_e": 302.9295207578689,
+              "dq": 0,
+              "east_mas": 40.0,
+              "electrons": 311.46429172344506,
+              "excluded": 0.0350229153840892,
+              "north_mas": 0.0,
+              "peak": [
+                1984,
+                981
+              ],
+              "peak_column_e": 105.9589096903801,
+              "peak_e": 61.237525939941406,
+              "radius_mas": 120,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            },
+            {
+              "area_pix": 28.5537109375,
+              "clean_e": 282.0507842907682,
+              "dq": 0,
+              "east_mas": 28.284271247461902,
+              "electrons": 290.5855552563444,
+              "excluded": 0.035021717569000306,
+              "north_mas": 28.2842712474619,
+              "peak": [
+                1984,
+                981
+              ],
+              "peak_column_e": 100.09609891846776,
+              "peak_e": 61.237525939941406,
+              "radius_mas": 120,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            },
+            {
+              "area_pix": 28.5556640625,
+              "clean_e": 280.49481198657304,
+              "dq": 4352,
+              "east_mas": 2.4492935982947065e-15,
+              "electrons": 2106.5178175466135,
+              "excluded": 0.035771690434663654,
+              "north_mas": 40.0,
+              "peak": [
+                1988,
+                981
+              ],
+              "peak_column_e": 1817.4882345944643,
+              "peak_e": 84734.875,
+              "radius_mas": 120,
+              "sat_area": 0.0007523682500598475,
+              "sat_pixels": 2,
+              "saturated_e": 1817.4882345944643
+            },
+            {
+              "area_pix": 28.55859375,
+              "clean_e": 265.09118331596255,
+              "dq": 4352,
+              "east_mas": -28.2842712474619,
+              "electrons": 187984.38620672002,
+              "excluded": 0.11342497606346601,
+              "north_mas": 28.284271247461902,
+              "peak": [
+                1988,
+                981
+              ],
+              "peak_column_e": 187710.7602524385,
+              "peak_e": 84734.875,
+              "radius_mas": 120,
+              "sat_area": 0.0784092463411298,
+              "sat_pixels": 5,
+              "saturated_e": 187710.7602524385
+            },
+            {
+              "area_pix": 28.564453125,
+              "clean_e": 383.6381630655378,
+              "dq": 4352,
+              "east_mas": -40.0,
+              "electrons": 328795.8322259728,
+              "excluded": 0.17138461538461539,
+              "north_mas": 4.898587196589413e-15,
+              "peak": [
+                1988,
+                980
+              ],
+              "peak_column_e": 328403.83432142437,
+              "peak_e": 83873.84375,
+              "radius_mas": 120,
+              "sat_area": 0.13709401709401708,
+              "sat_pixels": 5,
+              "saturated_e": 328403.83432142437
+            },
+            {
+              "area_pix": 28.560546875,
+              "clean_e": 355.69479949213564,
+              "dq": 4352,
+              "east_mas": -28.28427124746191,
+              "electrons": 308007.50688759424,
+              "excluded": 0.14566094508650757,
+              "north_mas": -28.2842712474619,
+              "peak": [
+                1988,
+                979
+              ],
+              "peak_column_e": 307647.56248743087,
+              "peak_e": 83606.453125,
+              "radius_mas": 120,
+              "sat_area": 0.1282568556383779,
+              "sat_pixels": 6,
+              "saturated_e": 307647.56248743087
+            },
+            {
+              "area_pix": 28.5673828125,
+              "clean_e": 300.44852670654655,
+              "dq": 4352,
+              "east_mas": -7.347880794884118e-15,
+              "electrons": 112320.49735392071,
+              "excluded": 0.06067753734659693,
+              "north_mas": -40.0,
+              "peak": [
+                1988,
+                979
+              ],
+              "peak_column_e": 112016.57837897539,
+              "peak_e": 83606.453125,
+              "radius_mas": 120,
+              "sat_area": 0.04676443441698287,
+              "sat_pixels": 5,
+              "saturated_e": 112016.57837897539
+            },
+            {
+              "area_pix": 28.560546875,
+              "clean_e": 313.7137391651049,
+              "dq": 0,
+              "east_mas": 28.284271247461895,
+              "electrons": 318.922949959524,
+              "excluded": 0.02137044382137728,
+              "north_mas": -28.28427124746191,
+              "peak": [
+                1984,
+                981
+              ],
+              "peak_column_e": 110.91253232583404,
+              "peak_e": 61.237525939941406,
+              "radius_mas": 120,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            }
+          ],
+          "sky_e": 21.64563751220703
+        }
+      }
+    },
+    "icuq03kvq": {
+      "column": {
+        "cross_width": [
+          1,
+          17
+        ],
+        "edge": true,
+        "gaia_moved_arcsec": 0.03926920531460765,
+        "gaia_sep_arcsec": 0.04037055294042142,
+        "loc": [
+          1990.0080271443185,
+          421.99498303480095
+        ],
+        "nearest_mas": 123.33138216445279,
+        "pixel": [
+          1990,
+          981
+        ],
+        "row": 422,
+        "runs_e": [
+          0,
+          982,
+          983
+        ],
+        "runs_sat": [
+          0,
+          981,
+          982
+        ],
+        "sky": [
+          334.5829876373542,
+          40.549166529607874
+        ],
+        "sums_e": 86693058.27636719
+      },
+      "coverage": {
+        "1": {
+          "centres": 391,
+          "projections": 3505,
+          "saturated": 173
+        },
+        "2": {
+          "centres": 768,
+          "projections": 6876,
+          "saturated": 3511
+        }
+      },
+      "duration": 390.0,
+      "etag": "\"acedc97f4e68a87f50f676fa711c6c75\"",
+      "headers": "306131518a84d3205bb84b4875dd605915b3924a6f89ace9836d2fadfec0ab90",
+      "mjd": 57306.91687988,
+      "product": "https://stpubdata.s3.amazonaws.com/hst/public/icuq/icuq03kvq/icuq03kvq_flc.fits",
+      "references": {
+        "B": {
+          "centre": [
+            2176.4072241101912,
+            79.34726501838493
+          ],
+          "chip": 1,
+          "jac": [
+            [
+              -0.03898858270428293,
+              -0.007773678302669396
+            ],
+            [
+              -0.010262764992046043,
+              0.03825313518746043
+            ]
+          ],
+          "n_sky": 438,
+          "nominal": {
+            "120": {
+              "area_pix": 28.80078125,
+              "clean_e": 46.36975403316319,
+              "dq": 0,
+              "east_mas": 0.0,
+              "electrons": 46.42480359598994,
+              "excluded": 0.00010172250101722501,
+              "north_mas": 0.0,
+              "peak": [
+                2178,
+                78
+              ],
+              "peak_column_e": 23.206436960026622,
+              "peak_e": 54.813140869140625,
+              "radius_mas": 120,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            },
+            "160": {
+              "area_pix": 51.1845703125,
+              "clean_e": 122.26257225684822,
+              "dq": 0,
+              "east_mas": 0.0,
+              "electrons": 139.76833323575556,
+              "excluded": 0.018201591208288022,
+              "north_mas": 0.0,
+              "peak": [
+                2177,
+                76
+              ],
+              "peak_column_e": 34.16881019435823,
+              "peak_e": 63.751068115234375,
+              "radius_mas": 160,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            },
+            "80": {
+              "area_pix": 12.7998046875,
+              "clean_e": 17.119058035314083,
+              "dq": 0,
+              "east_mas": 0.0,
+              "electrons": 17.119058035314083,
+              "excluded": 0.0,
+              "north_mas": 0.0,
+              "peak": [
+                2176,
+                78
+              ],
+              "peak_column_e": 9.964349647983909,
+              "peak_e": 51.87187194824219,
+              "radius_mas": 80,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            }
+          },
+          "offsets": [],
+          "sky_e": 41.76146125793457
+        },
+        "H": {
+          "centre": [
+            2009.983688350755,
+            198.2096290171016
+          ],
+          "chip": 2,
+          "jac": [
+            [
+              -0.03911009943901519,
+              -0.008041338398356856
+            ],
+            [
+              -0.010431488476256032,
+              0.03865162812530798
+            ]
+          ],
+          "n_sky": 447,
+          "nominal": {
+            "120": {
+              "area_pix": 28.3564453125,
+              "clean_e": 169.29323137458414,
+              "dq": 0,
+              "east_mas": 0.0,
+              "electrons": 157.47399223502725,
+              "excluded": 0.035265351103764164,
+              "north_mas": 0.0,
+              "peak": [
+                2010,
+                198
+              ],
+              "peak_column_e": 38.394633861258626,
+              "peak_e": 38.93654251098633,
+              "radius_mas": 120,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            },
+            "160": {
+              "area_pix": 50.4091796875,
+              "clean_e": 205.82643717853352,
+              "dq": 0,
+              "east_mas": 0.0,
+              "electrons": 194.07178961252794,
+              "excluded": 0.027024932679827196,
+              "north_mas": 0.0,
+              "peak": [
+                2010,
+                198
+              ],
+              "peak_column_e": 33.06253572599962,
+              "peak_e": 38.93654251098633,
+              "radius_mas": 160,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            },
+            "80": {
+              "area_pix": 12.6064453125,
+              "clean_e": 121.58043529745191,
+              "dq": 0,
+              "east_mas": 0.0,
+              "electrons": 118.42940767528489,
+              "excluded": 0.021148036253776436,
+              "north_mas": 0.0,
+              "peak": [
+                2010,
+                198
+              ],
+              "peak_column_e": 41.652556953486055,
+              "peak_e": 38.93654251098633,
+              "radius_mas": 80,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            }
+          },
+          "offsets": [],
+          "sky_e": 16.217119216918945
+        },
+        "P": {
+          "centre": [
+            1987.1128069445188,
+            982.3145216974041
+          ],
+          "chip": 2,
+          "jac": [
+            [
+              -0.03903618689742888,
+              -0.007937840157978826
+            ],
+            [
+              -0.010387044024284012,
+              0.03846362908177525
+            ]
+          ],
+          "n_sky": 437,
+          "nominal": {
+            "120": {
+              "area_pix": 28.568359375,
+              "clean_e": 8804.386461386923,
+              "dq": 4352,
+              "east_mas": 0.0,
+              "electrons": 39008.73217468569,
+              "excluded": 0.026252820127162096,
+              "north_mas": 0.0,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 38772.02162348991,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.01398099405209544,
+              "sat_pixels": 2,
+              "saturated_e": 30205.16399579402
+            },
+            "160": {
+              "area_pix": 50.77734375,
+              "clean_e": 14249.767077000753,
+              "dq": 4352,
+              "east_mas": 0.0,
+              "electrons": 179663.25863569224,
+              "excluded": 0.061735518116778215,
+              "north_mas": 0.0,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 179316.45295754354,
+              "peak_e": 75522.3984375,
+              "radius_mas": 160,
+              "sat_area": 0.04204169551503962,
+              "sat_pixels": 3,
+              "saturated_e": 165415.82560124062
+            },
+            "80": {
+              "area_pix": 12.697265625,
+              "clean_e": 159.21499701216817,
+              "dq": 0,
+              "east_mas": 0.0,
+              "electrons": 159.21499701216817,
+              "excluded": 0.0,
+              "north_mas": 0.0,
+              "peak": [
+                1988,
+                982
+              ],
+              "peak_column_e": 54.51756115630269,
+              "peak_e": 41.41969680786133,
+              "radius_mas": 80,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            }
+          },
+          "offsets": [
+            {
+              "area_pix": 28.5634765625,
+              "clean_e": 7097.576685170643,
+              "dq": 4352,
+              "east_mas": 5.0,
+              "electrons": 28041.838639325462,
+              "excluded": 0.026394064754350577,
+              "north_mas": 0.0,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 27801.56404210534,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.009709733666108243,
+              "sat_pixels": 2,
+              "saturated_e": 20945.37427130714
+            },
+            {
+              "area_pix": 28.5556640625,
+              "clean_e": 7256.261211226229,
+              "dq": 4352,
+              "east_mas": 3.5355339059327378,
+              "electrons": 25984.898700116668,
+              "excluded": 0.024212578229198728,
+              "north_mas": 3.5355339059327373,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 25746.498343107756,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.008686433432509149,
+              "sat_pixels": 1,
+              "saturated_e": 18729.672308536246
+            },
+            {
+              "area_pix": 28.5654296875,
+              "clean_e": 8216.017918766476,
+              "dq": 4352,
+              "east_mas": 3.061616997868383e-16,
+              "electrons": 30705.535945278592,
+              "excluded": 0.022973573553040923,
+              "north_mas": 5.0,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 30469.728288806975,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.010426993948924823,
+              "sat_pixels": 1,
+              "saturated_e": 22490.354543714784
+            },
+            {
+              "area_pix": 28.564453125,
+              "clean_e": 9558.38013859652,
+              "dq": 4352,
+              "east_mas": -3.5355339059327373,
+              "electrons": 40707.38110298477,
+              "excluded": 0.023794871794871796,
+              "north_mas": 3.5355339059327378,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 40473.84919320792,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.014427350427350428,
+              "sat_pixels": 2,
+              "saturated_e": 31149.62550311722
+            },
+            {
+              "area_pix": 28.5595703125,
+              "clean_e": 10483.85551962955,
+              "dq": 4352,
+              "east_mas": -5.0,
+              "electrons": 50952.85751471529,
+              "excluded": 0.02656864421268593,
+              "north_mas": 6.123233995736766e-16,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 50719.70440514805,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.018704051974696528,
+              "sat_pixels": 2,
+              "saturated_e": 40469.52624292392
+            },
+            {
+              "area_pix": 28.5625,
+              "clean_e": 10366.507901966572,
+              "dq": 4352,
+              "east_mas": -3.5355339059327386,
+              "electrons": 54740.59513701778,
+              "excluded": 0.029164387308533917,
+              "north_mas": -3.5355339059327373,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 54505.33582046535,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.02048003282275711,
+              "sat_pixels": 2,
+              "saturated_e": 44374.66618701164
+            },
+            {
+              "area_pix": 28.5615234375,
+              "clean_e": 9270.979462530464,
+              "dq": 4352,
+              "east_mas": -9.184850993605148e-16,
+              "electrons": 48366.97294922266,
+              "excluded": 0.029780832222108252,
+              "north_mas": -5.0,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 48128.594376112334,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.018053133654733818,
+              "sat_pixels": 2,
+              "saturated_e": 39096.77529977262
+            },
+            {
+              "area_pix": 28.55859375,
+              "clean_e": 7955.29475992918,
+              "dq": 4352,
+              "east_mas": 3.535533905932737,
+              "electrons": 37060.44699996244,
+              "excluded": 0.028484475447955137,
+              "north_mas": -3.5355339059327386,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 36820.174623725936,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.013472849131445766,
+              "sat_pixels": 2,
+              "saturated_e": 29106.152869602665
+            },
+            {
+              "area_pix": 28.5634765625,
+              "clean_e": 5403.983795442618,
+              "dq": 4352,
+              "east_mas": 10.0,
+              "electrons": 18380.62265704386,
+              "excluded": 0.02704365961229444,
+              "north_mas": 0.0,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 18136.72834548354,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.006017299736743136,
+              "sat_pixels": 1,
+              "saturated_e": 12978.040654733777
+            },
+            {
+              "area_pix": 28.5654296875,
+              "clean_e": 5613.325988906901,
+              "dq": 4352,
+              "east_mas": 7.0710678118654755,
+              "electrons": 15419.33259382518,
+              "excluded": 0.023486376534135586,
+              "north_mas": 7.071067811865475,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 15178.764281955082,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.004546853099039349,
+              "sat_pixels": 1,
+              "saturated_e": 9807.269358406775
+            },
+            {
+              "area_pix": 28.5634765625,
+              "clean_e": 7587.038454563357,
+              "dq": 4352,
+              "east_mas": 6.123233995736766e-16,
+              "electrons": 23440.047022303566,
+              "excluded": 0.020069062190160348,
+              "north_mas": 10.0,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 23205.205967241898,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.007350678655680536,
+              "sat_pixels": 1,
+              "saturated_e": 15853.856481635012
+            },
+            {
+              "area_pix": 28.552734375,
+              "clean_e": 10284.939659869298,
+              "dq": 4352,
+              "east_mas": -7.071067811865475,
+              "electrons": 42013.44659799617,
+              "excluded": 0.021034270469936386,
+              "north_mas": 7.0710678118654755,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 41783.19233251177,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.014706888296053081,
+              "sat_pixels": 2,
+              "saturated_e": 31728.928615735844
+            },
+            {
+              "area_pix": 28.5634765625,
+              "clean_e": 12163.15185311297,
+              "dq": 4352,
+              "east_mas": -10.0,
+              "electrons": 63669.56050366489,
+              "excluded": 0.027180416424493144,
+              "north_mas": 1.2246467991473533e-15,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 63439.63173098909,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.023761496119525456,
+              "sat_pixels": 2,
+              "saturated_e": 51506.63658439461
+            },
+            {
+              "area_pix": 28.5615234375,
+              "clean_e": 11860.975345577113,
+              "dq": 4352,
+              "east_mas": -7.071067811865477,
+              "electrons": 72515.96187561378,
+              "excluded": 0.03319998632338359,
+              "north_mas": -7.071067811865475,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 72281.51937996317,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.02790029746640681,
+              "sat_pixels": 2,
+              "saturated_e": 60655.33982749283
+            },
+            {
+              "area_pix": 28.564453125,
+              "clean_e": 9697.737397844438,
+              "dq": 4352,
+              "east_mas": -1.8369701987210296e-15,
+              "electrons": 58489.954789646436,
+              "excluded": 0.03357264957264957,
+              "north_mas": -10.0,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 58249.16639490286,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.02246153846153846,
+              "sat_pixels": 2,
+              "saturated_e": 48792.95817679074
+            },
+            {
+              "area_pix": 28.56640625,
+              "clean_e": 7079.345054513775,
+              "dq": 4352,
+              "east_mas": 7.071067811865474,
+              "electrons": 34270.64717629831,
+              "excluded": 0.030220155886776973,
+              "north_mas": -7.071067811865477,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 34026.27424527425,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.012580336387255572,
+              "sat_pixels": 2,
+              "saturated_e": 27192.478260412812
+            },
+            {
+              "area_pix": 28.560546875,
+              "clean_e": 2120.6747252247296,
+              "dq": 0,
+              "east_mas": 20.0,
+              "electrons": 3667.2079152786173,
+              "excluded": 0.030465704711755453,
+              "north_mas": 0.0,
+              "peak": [
+                1990,
+                982
+              ],
+              "peak_column_e": 3417.2686771964654,
+              "peak_e": 13995.5263671875,
+              "radius_mas": 120,
+              "sat_area": 0.0007180469123982767,
+              "sat_pixels": 1,
+              "saturated_e": 1548.5162144852802
+            },
+            {
+              "area_pix": 28.568359375,
+              "clean_e": 2352.5832970570773,
+              "dq": 0,
+              "east_mas": 14.142135623730951,
+              "electrons": 2719.584085388109,
+              "excluded": 0.025569152936350585,
+              "north_mas": 14.14213562373095,
+              "peak": [
+                1990,
+                982
+              ],
+              "peak_column_e": 2476.505157756619,
+              "peak_e": 13995.5263671875,
+              "radius_mas": 120,
+              "sat_area": 0.00017091679770287824,
+              "sat_pixels": 1,
+              "saturated_e": 368.6943367822096
+            },
+            {
+              "area_pix": 28.564453125,
+              "clean_e": 6082.885254311375,
+              "dq": 0,
+              "east_mas": 1.2246467991473533e-15,
+              "electrons": 11907.423816944472,
+              "excluded": 0.015179487179487179,
+              "north_mas": 20.0,
+              "peak": [
+                1990,
+                982
+              ],
+              "peak_column_e": 11675.894678098615,
+              "peak_e": 13995.5263671875,
+              "radius_mas": 120,
+              "sat_area": 0.002700854700854701,
+              "sat_pixels": 1,
+              "saturated_e": 5825.370521158911
+            },
+            {
+              "area_pix": 28.5654296875,
+              "clean_e": 11573.535108463373,
+              "dq": 4352,
+              "east_mas": -14.14213562373095,
+              "electrons": 42617.50937132677,
+              "excluded": 0.01572595808690301,
+              "north_mas": 14.142135623730951,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 42395.00866302801,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.014392670336056887,
+              "sat_pixels": 1,
+              "saturated_e": 31044.063157062046
+            },
+            {
+              "area_pix": 28.556640625,
+              "clean_e": 14131.958614270203,
+              "dq": 4352,
+              "east_mas": -20.0,
+              "electrons": 89416.39763123356,
+              "excluded": 0.034641953354763694,
+              "north_mas": 2.4492935982947065e-15,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 89192.32217838895,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.034641953354763694,
+              "sat_pixels": 2,
+              "saturated_e": 75284.43901696336
+            },
+            {
+              "area_pix": 28.5634765625,
+              "clean_e": 14155.544703446329,
+              "dq": 4352,
+              "east_mas": -14.142135623730955,
+              "electrons": 113217.34570854437,
+              "excluded": 0.04530069404082191,
+              "north_mas": -14.14213562373095,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 112982.87162031699,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.04530069404082191,
+              "sat_pixels": 2,
+              "saturated_e": 99061.80100509804
+            },
+            {
+              "area_pix": 28.56640625,
+              "clean_e": 10321.89047686616,
+              "dq": 4352,
+              "east_mas": -3.673940397442059e-15,
+              "electrons": 81425.8779506986,
+              "excluded": 0.04177492137289758,
+              "north_mas": -20.0,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 81178.6448777751,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.03254478326268289,
+              "sat_pixels": 2,
+              "saturated_e": 71104.6028952077
+            },
+            {
+              "area_pix": 28.5634765625,
+              "clean_e": 5162.187513974495,
+              "dq": 4352,
+              "east_mas": 14.142135623730947,
+              "electrons": 27633.878458890133,
+              "excluded": 0.032890013333789186,
+              "north_mas": -14.142135623730955,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 27381.311218899675,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.010393517727101781,
+              "sat_pixels": 2,
+              "saturated_e": 22473.19074960053
+            },
+            {
+              "area_pix": 28.5615234375,
+              "clean_e": 250.24592971615493,
+              "dq": 0,
+              "east_mas": 40.0,
+              "electrons": 247.91188716702163,
+              "excluded": 0.03501213799705953,
+              "north_mas": 0.0,
+              "peak": [
+                1988,
+                982
+              ],
+              "peak_column_e": 60.299089319072664,
+              "peak_e": 41.41969680786133,
+              "radius_mas": 120,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            },
+            {
+              "area_pix": 28.5576171875,
+              "clean_e": 233.099073454272,
+              "dq": 0,
+              "east_mas": 28.284271247461902,
+              "electrons": 230.81061767367646,
+              "excluded": 0.03433300276989365,
+              "north_mas": 28.2842712474619,
+              "peak": [
+                1988,
+                982
+              ],
+              "peak_column_e": 47.458149703685194,
+              "peak_e": 41.41969680786133,
+              "radius_mas": 120,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            },
+            {
+              "area_pix": 28.5625,
+              "clean_e": 2187.86051088525,
+              "dq": 0,
+              "east_mas": 2.4492935982947065e-15,
+              "electrons": 2187.2382514947094,
+              "excluded": 0.009333971553610503,
+              "north_mas": 40.0,
+              "peak": [
+                1990,
+                982
+              ],
+              "peak_column_e": 1966.2126557938755,
+              "peak_e": 13995.5263671875,
+              "radius_mas": 120,
+              "sat_area": 0.0,
+              "sat_pixels": 0,
+              "saturated_e": 0.0
+            },
+            {
+              "area_pix": 28.5654296875,
+              "clean_e": 13176.728904194664,
+              "dq": 4352,
+              "east_mas": -28.2842712474619,
+              "electrons": 39059.07134630578,
+              "excluded": 0.011999589757615125,
+              "north_mas": 28.284271247461902,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 38855.19707908435,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.011999589757615125,
+              "sat_pixels": 1,
+              "saturated_e": 25882.342442111112
+            },
+            {
+              "area_pix": 28.5673828125,
+              "clean_e": 14131.140707744751,
+              "dq": 4352,
+              "east_mas": -40.0,
+              "electrons": 121480.4983096593,
+              "excluded": 0.04908898232659898,
+              "north_mas": 4.898587196589413e-15,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 121250.36331696436,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.04908898232659898,
+              "sat_pixels": 2,
+              "saturated_e": 107349.35760191455
+            },
+            {
+              "area_pix": 28.5693359375,
+              "clean_e": 14169.114540353883,
+              "dq": 4352,
+              "east_mas": -28.28427124746191,
+              "electrons": 174918.0790779912,
+              "excluded": 0.07267133823278073,
+              "north_mas": -28.2842712474619,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 174657.93167015305,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.07267133823278073,
+              "sat_pixels": 3,
+              "saturated_e": 160748.9645376373
+            },
+            {
+              "area_pix": 28.5615234375,
+              "clean_e": 10803.149399685906,
+              "dq": 4352,
+              "east_mas": -7.347880794884118e-15,
+              "electrons": 135569.53818756645,
+              "excluded": 0.05976681369029302,
+              "north_mas": -40.0,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 135316.0486594746,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.05658700037610695,
+              "sat_pixels": 3,
+              "saturated_e": 124766.60076635424
+            },
+            {
+              "area_pix": 28.5576171875,
+              "clean_e": 960.8249867568957,
+              "dq": 4352,
+              "east_mas": 28.284271247461895,
+              "electrons": 8704.901993368869,
+              "excluded": 0.03419621789830045,
+              "north_mas": -28.28427124746191,
+              "peak": [
+                1990,
+                981
+              ],
+              "peak_column_e": 8442.472613368183,
+              "peak_e": 75522.3984375,
+              "radius_mas": 120,
+              "sat_area": 0.003590602879321547,
+              "sat_pixels": 2,
+              "saturated_e": 7746.117014504038
+            }
+          ],
+          "sky_e": 13.798264503479004
+        }
+      }
+    }
+  }
+}
